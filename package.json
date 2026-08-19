@@ -51,7 +51,7 @@
     "karma-ie-launcher": "^1.0.0",
     "karma-mocha": "^2.0.1",
     "karma-mocha-reporter": "^2.2.5",
-    "karma-sauce-launcher": "^2.0.2",
+    "karma-sauce-launcher": "^4.3.6",
     "karma-webpack-preprocessor": "ekoopmans/karma-webpack-preprocessor#update-2021",
     "mocha": "^6.1.4",
     "pdftest": "^0.3.0",
